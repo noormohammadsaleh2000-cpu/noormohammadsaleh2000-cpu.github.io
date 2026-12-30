@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -5,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071A35">
 <meta name="description" content="Official medical and academic profile of Dr. Noor Mohammad Saleh | Sustainable Health">
-<title> دکتور نورمحمد صالح | سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه</title>
+<title>دکتور نورمحمد صالح | سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه</title>
 
 <style>
 :root{
@@ -25,7 +26,6 @@
 }
 
 *{box-sizing:border-box}
-
 html{scroll-behavior:smooth}
 
 body{
@@ -136,25 +136,42 @@ h1{
   display:inline-block;
   background:linear-gradient(135deg,#D8B45E,#F4D98F,#B68B38);
   color:#102849;
-  padding:8px 30px;
+  padding:8px 22px;
   border-radius:30px;
   font-weight:bold;
   box-shadow:0 6px 18px rgba(0,0,0,.25);
+  max-width:100%;
 }
 
-.slogan{
-  margin:15px auto 0;
-  max-width:620px;
-  padding:12px 18px;
-  border-radius:16px;
-  background:rgba(7,26,53,.35);
-  border:1px solid rgba(216,180,94,.3);
-  color:var(--gold-light);
-  font-size:clamp(14px,2.4vw,17px);
-  font-weight:700;
+/* PROFESSIONAL INTRODUCTION */
+
+.hero-details{
+  margin:24px auto 0;
+  max-width:650px;
   position:relative;
   z-index:1;
+  text-align:right;
 }
+
+.hero-details h3{
+  color:var(--gold-light);
+  font-size:19px;
+  margin:0 0 12px;
+  padding-bottom:9px;
+  border-bottom:1px solid var(--border);
+}
+
+.hero-details p{
+  margin:9px 0;
+  padding:9px 13px;
+  border-right:3px solid var(--gold);
+  border-radius:9px;
+  background:rgba(5,24,49,.48);
+  color:var(--text);
+  font-size:14px;
+}
+
+.hero-details strong{color:var(--gold-light)}
 
 /* LANGUAGES */
 
@@ -256,6 +273,7 @@ h1{
   border-radius:10px;
   color:#EAF1FA;
   transition:all .2s ease;
+  overflow-wrap:anywhere;
 }
 
 .info p:hover{
@@ -266,83 +284,6 @@ h1{
 .info strong{
   color:var(--gold-light);
   font-weight:800;
-}
-
-/* LISTS (Publications, Certificates, Experience) */
-
-.subhead{
-  margin:20px 0 12px;
-  padding:9px 14px;
-  border-radius:12px;
-  background:linear-gradient(135deg,rgba(216,180,94,.18),rgba(216,180,94,.06));
-  border-right:4px solid var(--gold);
-  color:var(--gold-light);
-  font-size:18px;
-  font-weight:800;
-}
-
-.subhead:first-of-type{margin-top:0}
-
-.list{
-  display:grid;
-  gap:13px;
-  counter-reset:item;
-}
-
-.list-item{
-  counter-increment:item;
-  padding:15px 16px;
-  border-radius:15px;
-  background:linear-gradient(100deg,rgba(5,24,49,.65),rgba(22,74,119,.55));
-  border:1px solid rgba(216,180,94,.23);
-  border-right:4px solid var(--gold);
-  position:relative;
-  transition:all .2s ease;
-}
-
-.list-item:hover{
-  background:rgba(28,83,138,.55);
-  border-color:rgba(216,180,94,.55);
-  transform:translateY(-2px);
-}
-
-.list-title{
-  display:flex;
-  gap:8px;
-  align-items:flex-start;
-  color:var(--gold-light);
-  font-weight:800;
-  font-size:15.5px;
-  line-height:1.75;
-}
-
-.list-title::before{
-  content:counter(item) ".";
-  color:var(--gold);
-  font-weight:800;
-  flex:0 0 auto;
-}
-
-.list-title.ltr{
-  direction:ltr;
-  text-align:left;
-}
-
-.list-meta{
-  display:grid;
-  gap:4px;
-  margin:9px 0 0 24px;
-  font-size:13.5px;
-  color:#D6E3F3;
-}
-
-.list-meta span{
-  display:block;
-}
-
-.list-meta b{
-  color:var(--gold);
-  font-weight:700;
 }
 
 /* LINKS */
@@ -384,7 +325,7 @@ h1{
   font-weight:800;
 }
 
-/* ORIGINAL ICONS - SVG PATHS UNCHANGED */
+/* ICONS */
 
 .ico{
   width:39px;
@@ -410,12 +351,6 @@ h1{
 }
 
 /* FOOTER */
-
-.section-note{
-  font-size:13px;
-  color:var(--gold);
-  margin-top:-8px;
-}
 
 .footer{
   text-align:center;
@@ -464,30 +399,21 @@ button:focus-visible{
     margin:16px 0;
   }
 
-  .card h2{
-    font-size:20px;
-  }
+  .card h2{font-size:20px}
 
   .links{
     grid-template-columns:1fr;
     gap:11px;
   }
 
-  .link{
-    padding:13px;
-  }
+  .link{padding:13px}
 
-  .languages{
-    gap:8px;
-  }
+  .languages{gap:8px}
 
-  .lang{
-    padding:8px 18px;
-  }
+  .lang{padding:8px 18px}
 
-  .list-meta{
-    margin-left:18px;
-  }
+  .hero-details h3{font-size:17px}
+  .hero-details p{font-size:13px}
 }
 
 @media(prefers-reduced-motion:reduce){
@@ -505,19 +431,82 @@ button:focus-visible{
 <body>
 <div class="wrap">
 
+<!-- HERO -->
+
 <header class="hero">
+
   <div class="avatar-ring">
-    <img class="avatar" src="doctor.jpg" alt="Portrait of Dr. Noor Mohammad Saleh">
+    <img class="avatar" src="doctor.jpg"
+    alt="Portrait of Dr. Noor Mohammad Saleh">
   </div>
 
-  <h1 data-fa="دکتور نورمحمد صالح" data-ps="ډاکټر نورمحمد صالح" data-en="Dr. Noor Mohammad Saleh">دکتور نورمحمد صالح</h1>
+  <h1 data-fa="دکتور نورمحمد صالح"
+      data-ps="ډاکټر نورمحمد صالح"
+      data-en="Dr. Noor Mohammad Saleh">
+      دکتور نورمحمد صالح
+  </h1>
 
   <p class="en-name">Dr. Noor Mohammad Saleh</p>
 
-  <span class="tagline" data-fa="سلامت پایدار" data-ps="دوامداره روغتیا" data-en="Sustainable Health">سلامت پایدار</span>
+  <span class="tagline"
+    data-fa="سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه"
+    data-ps="د پوهې او تجربې پر بنسټ دوامداره روغتیا، د ټولنې په خدمت کې"
+    data-en="Sustainable Health Based on Knowledge and Experience, Serving Society">
+    سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه
+  </span>
 
-  <p class="slogan" data-fa="سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه" data-ps="دوامداره روغتیا د پوهې او تجربې پر بنسټ، د ټولنې په خدمت کې" data-en="Sustainable health based on knowledge and experience, in service of the community">سلامت پایدار بر پایه دانش و تجربه، در خدمت جامعه</p>
+  <div class="hero-details">
+
+    <h3
+      data-fa="جایگاه علمی و مسلکی"
+      data-ps="علمي او مسلکي مقام"
+      data-en="Academic and Professional Standing">
+      جایگاه علمی و مسلکی
+    </h3>
+
+    <p>
+      <strong
+        data-fa="رتبه علمی:"
+        data-ps="علمي رتبه:"
+        data-en="Academic Rank:">رتبه علمی:</strong>
+      <span
+        data-fa="رتبه هفدهم در سطح کشور و رتبه نهم در سطح زون غرب (چهار ولایت افغانستان) در امتحان اگزیت شورای طبی افغانستان."
+        data-ps="د افغانستان د طبي شورا د اګزیټ ازموینه کې په ټول هېواد کې ۱۷مه او په لوېدیځه حوزه (څلور ولایتونه) کې ۹مه رتبه."
+        data-en="Ranked 17th nationally and 9th in the Western Zone (four provinces) in the Afghanistan Medical Council Exit Examination.">
+        رتبه هفدهم در سطح کشور و رتبه نهم در سطح زون غرب (چهار ولایت افغانستان) در امتحان اگزیت شورای طبی افغانستان.
+      </span>
+    </p>
+
+    <p>
+      <strong
+        data-fa="سمت:"
+        data-ps="دنده:"
+        data-en="Position:">سمت:</strong>
+      <span
+        data-fa="استاد دیپارتمنت‌های علوم طبی."
+        data-ps="د طبي علومو څانګو استاد."
+        data-en="Instructor in Medical Sciences Departments.">
+        استاد دیپارتمنت‌های علوم طبی.
+      </span>
+    </p>
+
+    <p>
+      <strong
+        data-fa="فعالیت مسلکی:"
+        data-ps="مسلکي فعالیت:"
+        data-en="Professional Practice:">فعالیت مسلکی:</strong>
+      <span
+        data-fa="پزشک عمومی و ارائه خدمات صحی در مطب (معاینه‌خانه شخصی)."
+        data-ps="عمومي ډاکټر او په شخصي معاینه‌خانه کې د روغتیايي خدمتونو وړاندې کول."
+        data-en="General Practitioner providing healthcare services at a private medical practice.">
+        پزشک عمومی و ارائه خدمات صحی در مطب (معاینه‌خانه شخصی).
+      </span>
+    </p>
+
+  </div>
 </header>
+
+<!-- LANGUAGES -->
 
 <nav class="languages" aria-label="Language selector">
   <button class="lang active" data-lang="fa" type="button">دری</button>
@@ -525,49 +514,74 @@ button:focus-visible{
   <button class="lang" data-lang="en" type="button">English</button>
 </nav>
 
+<!-- PROFESSIONAL PROFILE -->
+
 <section class="card">
-  <h2 data-fa="معرفی و مشخصات علمی" data-ps="پېژندنه او علمي پېژندنه" data-en="Professional & Academic Profile">معرفی و مشخصات علمی</h2>
+
+  <h2 data-fa="معرفی و مشخصات علمی"
+      data-ps="پېژندنه او علمي پېژندنه"
+      data-en="Professional & Academic Profile">
+      معرفی و مشخصات علمی
+  </h2>
 
   <div class="info">
+
     <p>
-      <strong data-fa="معالج:" data-ps="درملنه:" data-en="Practice:">معالج:</strong>
-      <span data-fa="امراض داخله عمومی (General Practitioner)" data-ps="د عمومي داخله ناروغۍ (General Practitioner)" data-en="General Practice (General Practitioner)">امراض داخله عمومی (General Practitioner)</span>
+      <strong data-fa="معالج:"
+              data-ps="درملنه:"
+              data-en="Practice:">معالج:</strong>
+      <span
+        data-fa="امراض داخله عمومی (General Practitioner)"
+        data-ps="د عمومي داخله ناروغۍ (General Practitioner)"
+        data-en="General Practice (General Practitioner)">
+        امراض داخله عمومی (General Practitioner)
+      </span>
     </p>
+
     <p>
-      <strong data-fa="سمت:" data-ps="دنده:" data-en="Position:">سمت:</strong>
-      <span data-fa="استاد دیپارتمنت‌های صحی ـ طبی" data-ps="د روغتیايي ـ طبي څانګو استاد" data-en="Instructor, Health & Medical Departments">استاد دیپارتمنت‌های صحی ـ طبی</span>
+      <strong data-fa="سمت:"
+              data-ps="دنده:"
+              data-en="Position:">سمت:</strong>
+      <span
+        data-fa="استاد دیپارتمنت‌های صحی ـ طبی"
+        data-ps="د روغتیايي ـ طبي څانګو استاد"
+        data-en="Instructor, Health & Medical Departments">
+        استاد دیپارتمنت‌های صحی ـ طبی
+      </span>
     </p>
+
     <p>
-      <strong data-fa="تحصیلات:" data-ps="زده کړې:" data-en="Education:">تحصیلات:</strong>
-      <span data-fa="تحصیلات عالی؛ دوره اینترنشیپ Medical Science در ایران" data-ps="لوړې زده کړې؛ په ایران کې د Medical Science انټرنشیپ دوره" data-en="Higher studies; Medical Science internship in Iran">تحصیلات عالی؛ دوره اینترنشیپ Medical Science در ایران</span>
+      <strong data-fa="تحصیلات:"
+              data-ps="زده کړې:"
+              data-en="Education:">تحصیلات:</strong>
+      <span
+        data-fa="تحصیلات عالی؛ دوره اینترنشیپ Medical Science در ایران"
+        data-ps="لوړې زده کړې؛ په ایران کې د Medical Science انټرنشیپ دوره"
+        data-en="Higher studies; Medical Science internship in Iran">
+        تحصیلات عالی؛ دوره اینترنشیپ Medical Science در ایران
+      </span>
     </p>
+
   </div>
 </section>
 
-<section class="card">
-  <h2 data-fa="جایگاه علمی و مسلکی" data-ps="علمي او مسلکي ځایګی" data-en="Academic & Professional Standing">جایگاه علمی و مسلکی</h2>
-
-  <div class="info">
-    <p data-fa="رتبه هفدهم در سطح کشور و رتبه نهم در سطح زون غرب (چهار ولایت) در امتحان اگزیت شورای طبی افغانستان." data-ps="په افغانستان کې د طبي شورا د اگزټ ازموینه کې په ټول هېواد کې اوولسم او په لویدیځ زون (څلور ولایتونه) کې نهم مقام." data-en="17th rank nationally and 9th rank in the Western Zone (four provinces) in the Afghanistan Medical Council exit exam.">رتبه هفدهم در سطح کشور و رتبه نهم در سطح زون غرب (چهار ولایت) در امتحان اگزیت شورای طبی افغانستان.</p>
-    <p>
-      <strong data-fa="سمت:" data-ps="دنده:" data-en="Position:">سمت:</strong>
-      <span data-fa="استاد دیپارتمنت‌های علوم طبی." data-ps="د طبي علومو څانګو استاد." data-en="Instructor, Medical Sciences Departments.">استاد دیپارتمنت‌های علوم طبی.</span>
-    </p>
-    <p>
-      <strong data-fa="فعالیت مسلکی:" data-ps="مسلکي فعالیت:" data-en="Professional Activity:">فعالیت مسلکی:</strong>
-      <span data-fa="پزشک عمومی و ارائه خدمات صحی در مطب (معاینه‌خانه شخصی)." data-ps="عمومي ډاکټر او په مطب (شخصي معاینه خانه) کې د روغتیايي خدماتو وړاندې کول." data-en="General practitioner and providing health services at a private clinic.">پزشک عمومی و ارائه خدمات صحی در مطب (معاینه‌خانه شخصی).</span>
-    </p>
-  </div>
-</section>
+<!-- CONTACT -->
 
 <section class="card">
-  <h2 data-fa="راه‌های ارتباطی" data-ps="د اړیکو لارې" data-en="Contact Information">راه‌های ارتباطی</h2>
+
+  <h2 data-fa="راه‌های ارتباطی"
+      data-ps="د اړیکو لارې"
+      data-en="Contact Information">
+      راه‌های ارتباطی
+  </h2>
 
   <div class="links">
 
     <a class="link" href="tel:+93795101505">
       <span class="ico">
-        <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.32.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.6 21 3 13.4 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.26.2 2.46.57 3.58a1 1 0 01-.24 1.02z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.32.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.6 21 3 13.4 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.26.2 2.46.57 3.58a1 1 0 01-.24 1.02z"/>
+        </svg>
       </span>
       <span>
         <b data-fa="تماس" data-ps="اړیکه" data-en="Call">تماس</b><br>
@@ -577,7 +591,9 @@ button:focus-visible{
 
     <a class="link" href="https://wa.me/93795101505" target="_blank" rel="noopener">
       <span class="ico" style="background:#25D366;color:white">
-        <svg viewBox="0 0 24 24"><path d="M20.52 3.48A11.8 11.8 0 0012.12 0C5.58 0 .26 5.32.26 11.86c0 2.09.55 4.13 1.59 5.93L.16 24l6.36-1.67a11.83 11.83 0 005.6 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.41zM12.13 21.7a9.82 9.82 0 01-5.01-1.37l-.36-.21-3.77.99 1.01-3.67-.24-.38a9.8 9.8 0 01-1.51-5.2c0-5.43 4.42-9.85 9.86-9.85 2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 012.89 6.97c0 5.43-4.42 9.85-9.85 9.85zm5.41-7.38c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.52s1.08 2.92 1.23 3.12c.15.2 2.13 3.25 5.16 4.56.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.28-.2-.58-.35z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M20.52 3.48A11.8 11.8 0 0012.12 0C5.58 0 .26 5.32.26 11.86c0 2.09.55 4.13 1.59 5.93L.16 24l6.36-1.67a11.83 11.83 0 005.6 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.41zM12.13 21.7a9.82 9.82 0 01-5.01-1.37l-.36-.21-3.77.99 1.01-3.67-.24-.38a9.8 9.8 0 01-1.51-5.2c0-5.43 4.42-9.85 9.86-9.85 2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 012.89 6.97c0 5.43-4.42 9.85-9.85 9.85zm5.41-7.38c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.52s1.08 2.92 1.23 3.12c.15.2 2.13 3.25 5.16 4.56.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.28-.2-.58-.35z"/>
+        </svg>
       </span>
       <span>
         <b data-fa="واتساپ" data-ps="واټساپ" data-en="WhatsApp">واتساپ</b><br>
@@ -587,7 +603,9 @@ button:focus-visible{
 
     <a class="link" href="mailto:noormohammadsaleh2000@gmail.com">
       <span class="ico brown">
-        <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/>
+        </svg>
       </span>
       <span>
         <b data-fa="ایمیل" data-ps="برېښنالیک" data-en="Email">ایمیل</b><br>
@@ -597,7 +615,9 @@ button:focus-visible{
 
     <a class="link" href="https://t.me/NMSaleh1380" target="_blank" rel="noopener">
       <span class="ico">
-        <svg viewBox="0 0 24 24"><path d="M21.8 4.2L18.5 20c-.25 1.12-.91 1.4-1.84.87l-5.1-3.76-2.46 2.37c-.27.27-.5.5-1.03.5l.37-5.2 9.47-8.56c.41-.37-.09-.58-.64-.21L5.56 13.3.52 11.72c-1.1-.34-1.12-1.1.23-1.63L20.45 2.5c.91-.34 1.71.22 1.35 1.7z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M21.8 4.2L18.5 20c-.25 1.12-.91 1.4-1.84.87l-5.1-3.76-2.46 2.37c-.27.27-.5.5-1.03.5l.37-5.2 9.47-8.56c.41-.37-.09-.58-.64-.21L5.56 13.3.52 11.72c-1.1-.34-1.12-1.1.23-1.63L20.45 2.5c.91-.34 1.71.22 1.35 1.7z"/>
+        </svg>
       </span>
       <span>
         <b data-fa="تلگرام" data-ps="ټیلیګرام" data-en="Telegram">تلگرام</b><br>
@@ -607,7 +627,9 @@ button:focus-visible{
 
     <a class="link" href="https://www.instagram.com/nmsaleh1380" target="_blank" rel="noopener">
       <span class="ico brown">
-        <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.5-3a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.5-3a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/>
+        </svg>
       </span>
       <span>
         <b>Instagram</b><br>
@@ -617,7 +639,9 @@ button:focus-visible{
 
     <a class="link" href="https://www.facebook.com/NMSaleh1380" target="_blank" rel="noopener">
       <span class="ico">
-        <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.42-3.2H13.5V8.55c0-.93.26-1.56 1.6-1.56h1.7V4.12c-.3-.04-1.33-.12-2.53-.12-2.5 0-4.2 1.53-4.2 4.34v2.26H7.25v3.2h2.82V22z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M13.5 22v-8.2h2.8l.42-3.2H13.5V8.55c0-.93.26-1.56 1.6-1.56h1.7V4.12c-.3-.04-1.33-.12-2.53-.12-2.5 0-4.2 1.53-4.2 4.34v2.26H7.25v3.2h2.82V22z"/>
+        </svg>
       </span>
       <span>
         <b>Facebook</b><br>
@@ -628,8 +652,15 @@ button:focus-visible{
   </div>
 </section>
 
+<!-- ACADEMIC PROFILES -->
+
 <section class="card">
-  <h2 data-fa="پروفایل‌های علمی" data-ps="علمي پروفایلونه" data-en="Academic Profiles">پروفایل‌های علمی</h2>
+
+  <h2 data-fa="پروفایل‌های علمی"
+      data-ps="علمي پروفایلونه"
+      data-en="Academic Profiles">
+      پروفایل‌های علمی
+  </h2>
 
   <div class="links">
 
@@ -659,87 +690,247 @@ button:focus-visible{
   </div>
 </section>
 
+<!-- SCIENTIFIC PUBLICATIONS -->
+
 <section class="card">
-  <h2 data-fa="مقالات علمی، پژوهشی" data-ps="علمي، څېړنیزې مقالې" data-en="Scientific & Research Articles">مقالات علمی، پژوهشی</h2>
 
-  <div class="list">
+  <h2>مقالات علمی و پژوهشی</h2>
 
-    <div class="list-item">
-      <div class="list-title ltr">Prevalence and Predictors of Psychological Distress Among University Students in Herat, Afghanistan: A Cross-Sectional Study</div>
-      <div class="list-meta">
-        <span><b>نویسندگان:</b> A. Rahimi, N. M. Saleh, N. A. Shayan</span>
-        <span><b>مجله:</b> Salamat Academia &amp; Research Journal</span>
-        <span><b>دوره و شماره:</b> 2(2)</span>
-        <span><b>صفحات:</b> 11–17</span>
-        <span><b>سال انتشار:</b> 2025</span>
-      </div>
-    </div>
+  <div class="info">
 
-    <div class="list-item">
-      <div class="list-title ltr">Diabetes Mellitus: From Understanding to Novel Approaches in Diagnosis and Treatment</div>
-      <div class="list-meta">
-        <span><b>عنوان فارسی:</b> دیابت شیرین؛ از شناخت تا رویکردهای نوین در تشخیص و درمان</span>
-        <span><b>نویسنده:</b> N. M. Saleh</span>
-        <span><b>مجله:</b> Jam-e-Danesh (Student Journal of Jami University)</span>
-        <span><b>دوره و شماره:</b> 6(24–25)</span>
-        <span><b>صفحات:</b> 59–78</span>
-        <span><b>سال انتشار:</b> 2025</span>
-      </div>
-    </div>
+    <p>
+      <strong>01. Prevalence and Predictors of Psychological Distress Among University Students in Herat, Afghanistan: A Cross-Sectional Study</strong><br>
+      نویسندگان: A. Rahimi, N. M. Saleh, N. A. Shayan<br>
+      مجله: Salamat Academia & Research Journal<br>
+      دوره و شماره: 2(2) | صفحات: 11–17 | سال انتشار: 2025
+    </p>
 
-    <div class="list-item">
-      <div class="list-title ltr">Assessment of Anxiety, Stress, and Depression: Insights from a Hospital-Based Outpatient Study in Herat, Afghanistan</div>
-      <div class="list-meta">
-        <span><b>نویسندگان:</b> S. N. A. Allemy, N. M. Saleh</span>
-        <span><b>مجله:</b> Salamat Academia &amp; Research Journal</span>
-        <span><b>دوره و شماره:</b> 1(1)</span>
-        <span><b>صفحات:</b> 3–10</span>
-        <span><b>سال انتشار:</b> 2024</span>
-      </div>
-    </div>
+    <p>
+      <strong>02. Diabetes Mellitus: From Understanding to Novel Approaches in Diagnosis and Treatment</strong><br>
+      عنوان فارسی: دیابت شیرین؛ از شناخت تا رویکردهای نوین در تشخیص و درمان<br>
+      نویسنده: N. M. Saleh<br>
+      مجله: Jam-e-Danesh (Student Journal of Jami University)<br>
+      دوره و شماره: 6(24–25) | صفحات: 59–78 | سال انتشار: 2025
+    </p>
 
-    <div class="list-item">
-      <div class="list-title ltr">Better Understanding of Viral Hepatitis B Disease</div>
-      <div class="list-meta">
-        <span><b>عنوان فارسی:</b> مرض ویروسی هپاتیت B را بهتر بشناسیم</span>
-        <span><b>نویسنده:</b> N. M. Saleh</span>
-        <span><b>مجله:</b> Jam-e-Danesh (Student Journal of Jami University)</span>
-        <span><b>دوره و شماره:</b> 6(20–21)</span>
-        <span><b>صفحات:</b> 35–38</span>
-        <span><b>سال انتشار:</b> 2024</span>
-      </div>
-    </div>
+    <p>
+      <strong>03. Assessment of Anxiety, Stress, and Depression: Insights from a Hospital-Based Outpatient Study in Herat, Afghanistan</strong><br>
+      نویسندگان: S. N. A. Allemy, N. M. Saleh<br>
+      مجله: Salamat Academia & Research Journal<br>
+      دوره و شماره: 1(1) | صفحات: 3–10 | سال انتشار: 2024
+    </p>
+
+    <p>
+      <strong>04. Better Understanding of Viral Hepatitis B Disease</strong><br>
+      عنوان فارسی: مرض ویروسی هپاتیت B را بهتر بشناسیم<br>
+      نویسنده: N. M. Saleh<br>
+      مجله: Jam-e-Danesh (Student Journal of Jami University)<br>
+      دوره و شماره: 6(20–21) | صفحات: 35–38 | سال انتشار: 2024
+    </p>
 
   </div>
 </section>
 
+<!-- BOOKS AND AUTHORSHIP -->
+
 <section class="card">
-  <h2 data-fa="کتاب‌ها و آثار تألیفی" data-ps="کتابونه او لیکل شوي آثار" data-en="Books & Authored Works">کتاب‌ها و آثار تألیفی</h2>
 
-  <div class="list">
+  <h2>کتاب‌ها و آثار تألیفی</h2>
 
-    <div class="list-item">
-      <div class="list-title">اشعار خاکباد (Khakbad)</div>
-      <div class="list-meta">
-        <span><b>نویسنده:</b> سعدی بهبودی</span>
-        <span><b>تصحیح:</b> N. M. Saleh</span>
-        <span><b>ناشر:</b> نشر امینی</span>
-        <span><b>سال چاپ:</b> 2023</span>
-      </div>
-    </div>
+  <div class="info">
 
-    <div class="list-item">
-      <div class="list-title">حسینو القرآن (Hassinu Al-Quran)</div>
-      <div class="list-meta">
-        <span><b>نویسنده:</b> N. M. Saleh</span>
-        <span><b>ناشر:</b> نشر احسان</span>
-        <span><b>شماره ISBN:</b> <span dir="ltr">978-622-326-002-5</span></span>
-        <span><b>سال انتشار:</b> 2022</span>
-      </div>
-    </div>
+    <p>
+      <strong>01. اشعار خاکباد (Khakbad)</strong><br>
+      نویسنده: سعدی بهبودی<br>
+      تصحیح: N. M. Saleh<br>
+      ناشر: نشر امینی | سال چاپ: 2023
+    </p>
 
-    <div class="list-item">
-      <div class="list-title">تحفة التلامیذ (Tuhfat al-Talameez)</div>
-      <div class="list-meta">
-        <span><b>نویسنده:</b> N. M. Saleh</span>
-        <span><b
+    <p>
+      <strong>02. حسینو القرآن (Hassinu Al-Quran)</strong><br>
+      نویسنده: N. M. Saleh<br>
+      ناشر: نشر احسان<br>
+      ISBN: 978-622-326-002-5<br>
+      سال انتشار: 2022
+    </p>
+
+    <p>
+      <strong>03. تحفة التلامیذ (Tuhfat al-Talameez)</strong><br>
+      نویسنده: N. M. Saleh<br>
+      ناشر: نشر امینی | سال چاپ: 2022
+    </p>
+
+    <p>
+      <strong>04. Alcoholic Beverages in the Light of Islamic Science</strong><br>
+      عنوان فارسی: مشروبات الکلی در روشنایی علوم اسلامی<br>
+      نویسنده: N. M. Saleh<br>
+      نوع اثر: کتاب چاپی<br>
+      محل چاپ: دانشگاه جامی | سال چاپ: 2022
+    </p>
+
+  </div>
+</section>
+
+<!-- EDUCATION AND CERTIFICATES -->
+
+<section class="card">
+
+  <h2>مدارک تحصیلی، گواهینامه‌ها و افتخارات</h2>
+
+  <div class="info">
+
+    <p>
+      <strong>01. گواهینامه رسمی دوره یک‌ساله انترنشیپ (Medical Science)</strong><br>
+      دانشگاه علوم طبی بیرجند، ایران<br>
+      ۱۴۰۴ / ۲۰۲۶
+    </p>
+
+    <p>
+      <strong>02. دیپلم رسمی فراغت از دانشکده طب معالجوی</strong><br>
+      وزارت تحصیلات عالی افغانستان | ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>03. جواز فعالیت و کارت ثبت شورای طبی افغانستان</strong><br>
+      کد ثبت: AMC-R29038<br>
+      تاریخ صدور: ۱۴۰۵/۰۹/۰۹<br>
+      تاریخ اعتبار تا: ۱۴۰۸/۰۹/۱۰
+    </p>
+
+    <p>
+      <strong>04. گواهینامه مقام اول المپیاد علمی با محوریت دیابت</strong><br>
+      دانشگاه جامی هرات | ۱۴۰۳
+    </p>
+
+    <p>
+      <strong>05. گواهینامه آموزشی «ارزیابی ضایعات پستان با استفاده از سونوگرافی»</strong><br>
+      ایران‌کلینیک – سرکنسولگری جمهوری اسلامی ایران در هرات<br>
+      ۱۴۰۴ / ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>06. گواهینامه آموزشی آنفلوآنزا</strong><br>
+      جمعیت هلال‌احمر ایران | ۱۴۰۴ / ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>07. گواهینامه آلودگی هوا و راه‌های محافظت از سلامت</strong><br>
+      جمعیت هلال‌احمر ایران | ۱۴۰۴ / ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>08. گواهینامه کمک‌های اولیه طبی</strong><br>
+      انستیتوت علوم صحی فردوسی | ۲۰۱۵
+    </p>
+
+    <p>
+      <strong>09. گواهینامه اساسات جراحی</strong><br>
+      دانشگاه جامی هرات | ۱۴۰۲
+    </p>
+
+    <p>
+      <strong>10. گواهینامه اصول پژوهش و مقاله‌نویسی</strong><br>
+      دانشگاه جامی هرات | ۱۴۰۱
+    </p>
+
+    <p>
+      <strong>11. گواهینامه زبان انگلیسی، سیستم LEES</strong><br>
+      مرکز آموزشی عطایی | ۱۳۹۸
+    </p>
+
+    <p>
+      <strong>12. گواهینامه پیشگیری از گازگرفتگی و مسمومیت با گاز کاربن مونوکساید</strong><br>
+      جمعیت هلال‌احمر ایران | ۱۴۰۴ / ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>13. تحسین‌نامه موفقیت در امتحان اگزیت شورای طبی افغانستان</strong><br>
+      کسب رتبه هفدهم در سطح کشور و رتبه نهم در سطح زون غرب (چهار ولایت افغانستان).<br>
+      دانشگاه جامی | ۱۴۰۵
+    </p>
+
+  </div>
+</section>
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section class="card">
+
+  <h2>سوابق کاری و تجربه‌های کلینیکی</h2>
+
+  <div class="info">
+
+    <p>
+      <strong>01. تجربه کاری و فعالیت‌های کلینیکی در بخش‌های OPD، عاجل و راندهای بخش</strong><br>
+      شفاخانه تخصصی حکیم فارابی، هرات<br>
+      مدت فعالیت: ۱۹ جولای ۲۰۲۳ الی ۱۹ مارچ ۲۰۲۴
+    </p>
+
+    <p>
+      <strong>02. تکمیل دوره آموزش و فعالیت‌های کلینیکی در بخش‌های OPD، عاجل و سونوگرافی</strong><br>
+      مرکز تشخیصیه MDC، هرات<br>
+      مدت فعالیت: ۹ اپریل ۲۰۲۴ الی ۹ جنوری ۲۰۲۵
+    </p>
+
+    <p>
+      <strong>03. حضور و سابقه کاری در بیمارستان‌های فوق تخصصی ایران</strong><br>
+      بیمارستان‌های رازی، ولیعصر و امام رضا<br>
+      مدت فعالیت: دلو ۱۴۰۳ الی ختم ۱۴۰۵
+    </p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  © <span id="year"></span>
+  Dr. Noor Mohammad Saleh · Sustainable Health
+</footer>
+
+</div>
+
+<script>
+const dictDir={
+  fa:"rtl",
+  ps:"rtl",
+  en:"ltr"
+};
+
+function setLanguage(lang){
+
+  if(!dictDir[lang]) return;
+
+  document.documentElement.lang=lang;
+  document.documentElement.dir=dictDir[lang];
+
+  document.querySelectorAll("[data-"+lang+"]").forEach(el=>{
+    el.textContent=el.getAttribute("data-"+lang);
+  });
+
+  document.querySelectorAll(".lang").forEach(button=>{
+    const active=button.dataset.lang===lang;
+    button.classList.toggle("active",active);
+    button.setAttribute("aria-pressed",String(active));
+  });
+}
+
+document.querySelectorAll(".lang").forEach(button=>{
+  button.addEventListener("click",()=>{
+    setLanguage(button.dataset.lang);
+  });
+});
+
+document.getElementById("year").textContent=
+  new Date().getFullYear();
+
+document.querySelectorAll(".lang").forEach(button=>{
+  button.setAttribute(
+    "aria-pressed",
+    String(button.classList.contains("active"))
+  );
+});
+</script>
+
+</body>
+</html>
